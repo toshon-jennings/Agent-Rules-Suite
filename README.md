@@ -24,5 +24,17 @@ This repo is for project context that humans and coding agents can both use: sou
 | [HANDOFF.md](./HANDOFF.md) | **Context & Continuity:** Active task state and continuity notes for the repository. |
 | [SUMMARY.md](./SUMMARY.md) | **Resource Management:** Source map for the repository. |
 
+## Skills
+
+Agent Skills that ship with their own scripts live in [`skills/`](./skills). Copy a skill folder into your agent's skills directory to use it.
+
+| Skill | Description |
+| --- | --- |
+| [dmg-background](./skills/dmg-background) | Design, build and **verify** a styled macOS DMG install window. Includes a background generator, a label-contrast checker, a window-capture verifier, and a fix for electron-builder versions that silently build a plain window. Measured on macOS 26 only; see its [compatibility record](./skills/dmg-background/references/compatibility.md). |
+
+## License
+
+[MIT](./LICENSE)
+
 ---
 **Supplemental Markdown templates may be added here over time.**

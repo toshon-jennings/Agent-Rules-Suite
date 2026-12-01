@@ -1,0 +1,10 @@
+{
+  "window": { "width": 540, "visibleHeight": 380, "titleBar": 32 },
+  "icons": {
+    "size": 100,
+    "app": { "x": 140, "y": 225 },
+    "applications": { "x": 400, "y": 225 }
+  },
+  "labels": { "text": ["dark", "white"] },
+  "brand": { "field": "#15171c", "accent": "#e8a317", "wordmark": "YourApp" }
+}
